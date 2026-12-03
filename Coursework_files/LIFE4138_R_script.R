@@ -53,7 +53,7 @@ load_data <- function(filename) {
     )
   }
 
-# Each insect ID should appear only once; stop if any ID is repeated
+# Each insect ID should appear only once, stop if any ID is repeated
   if (any(duplicated(df$individual))) {
     stop("Duplicate individual identifiers found")
   }
@@ -126,7 +126,6 @@ clean_data <- function(df) {
   return(df)
 }
 
-# calculate_summary() summary statistics of body mass for each treatment on each day
 calculate_summary <- function(df) {
 
 # Group by treatment and day, then calculate the mean mass, standard deviation and number of insects (n) per group.
